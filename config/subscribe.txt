@@ -3,9 +3,9 @@
 # This is a list of subscription sources, with one subscription address per line
 # Supports setting UA: https://xxx.com/subscribe.m3u UA="xxx"
 
-
-
-
+# 公开订阅源（2026-12-21 验证 HTTP 200，频道名与 demo.txt 模板匹配度高）
+# 注意：公开源时效性差，失效时请更换；请自行确认内容合规性
+https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
 
 [WHITELIST]
 # 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
