@@ -5,6 +5,11 @@
 http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/interface.m3u
 https://iptv-org.github.io/iptv/index.m3u
 http://47.100.113.197:2765/u/ol8pmmzD8ajmhtAdJjpv1Sp0/interface.m3u
+https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/countries/cn.m3u
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
+https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
+https://raw.githubusercontent.com/kimwang1978/collect-tv-txt/main/others_output.txt
+https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.txt
 
 [WHITELIST]
 # 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
