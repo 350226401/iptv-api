@@ -1,3 +1,10 @@
 # 这是订阅源列表，每行一个订阅地址
-# API 写权限测试占位
-https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u
+# 支持设置UA：https://xxx.com/subscribe.m3u UA="xxx"
+
+# 用户提供的国内可访问源（2026-12-22 验证 HTTP 200）
+http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/interface.m3u
+https://iptv-org.github.io/iptv/index.m3u
+http://47.100.113.197:2765/u/ol8pmmzD8ajmhtAdJjpv1Sp0/interface.m3u
+
+[WHITELIST]
+# 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
